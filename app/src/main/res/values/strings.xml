@@ -1,0 +1,57 @@
+<resources>
+    <string name="app_name">My city</string>
+    <string name="cafeteria">☕ Cafeterías</string>
+    <string name="restaurantes">🍽️ Restaurantes</string>
+    <string name="parques">🌳 Parques y Áreas Verdes</string>
+    <string name="centros_comerciales">🛍️ Centros Comerciales</string>
+
+    <string name="cafe_central_title">Café Micheladas</string>
+    <string name="cafe_central_subtitle">Junto a la Catedral, vista espectacular</string>
+    <string name="cafe_central_detail">Una cafetería tradicional con vista directa a la Catedral de Morelia. Perfecta para disfrutar de un café de altura michoacano y un pan de pueblo. Ideal al atardecer.</string>
+
+    <string name="cafe_el_rincon_title">Ate y Cacao</string>
+    <string name="cafe_el_rincon_subtitle">Especialidad en chocolate de metate</string>
+    <string name="cafe_el_rincon_detail">Un lugar que celebra las raíces michoacanas, ofreciendo chocolate caliente de metate y ate moreliano. Tienen una pequeña galería de arte local.</string>
+
+    <string name="cafe_gourmet_title">Libertad Café</string>
+    <string name="cafe_gourmet_subtitle">Ambiente bohemio en el Centro Histórico</string>
+    <string name="cafe_gourmet_detail">Conocido por su ambiente tranquilo, ideal para trabajar o estudiar. Sus métodos de extracción de café (V60, Chemex) son su especialidad.</string>
+
+    <string name="rest_sabor_mex_title">Fonda Las Mercedes</string>
+    <string name="rest_sabor_mex_subtitle">Cocina tradicional michoacana</string>
+    <string name="rest_sabor_mex_detail">Un ícono de la gastronomía moreliana. Prueba las corundas y los uchepos, platillos típicos. Se recomienda reservar, especialmente para comer los domingos.</string>
+
+    <string name="rest_la_pasta_title">Lu Cocina Michoacana</string>
+    <string name="rest_la_pasta_subtitle">Innovación con ingredientes locales</string>
+    <string name="rest_la_pasta_detail">Restaurante de alta cocina que reinterpreta los sabores de Michoacán. Reconocido por su menú de degustación y su ubicación céntrica y elegante.</string>
+
+    <string name="rest_sushi_fan_title">Tata Mezcalería</string>
+    <string name="rest_sushi_fan_subtitle">Mezcal y tapas en un ambiente rústico</string>
+    <string name="rest_sushi_fan_detail">Aunque el nombre sugiere mezcal, también sirven cenas excelentes. Perfecto para probar diferentes tipos de mezcal artesanal michoacano acompañado de botanas.</string>
+
+    <string name="parque_central_title">Bosque Cuauhtémoc</string>
+    <string name="parque_central_subtitle">El pulmón verde más grande de Morelia</string>
+    <string name="parque_central_detail">Extenso parque con senderos, áreas de juegos y una ciclovía. Ideal para ejercicio, picnics o una tarde de descanso. Es hogar del Museo de Historia Natural.</string>
+
+    <string name="parque_botanico_title">Jardín de las Rosas</string>
+    <string name="parque_botanico_subtitle">Hermoso patio central histórico</string>
+    <string name="parque_botanico_detail">Ubicado frente al Conservatorio de las Rosas, es un pequeño y encantador jardín rodeado de cafés y restaurantes. Un lugar perfecto para sentarse y observar el ambiente cultural.</string>
+
+    <string name="parque_deportivo_title">Calzada Fray Antonio de San Miguel</string>
+    <string name="parque_deportivo_subtitle">Paseo peatonal emblemático</string>
+    <string name="parque_deportivo_detail">Una hermosa calle peatonal flanqueada por arcos de cantera rosa. Es el lugar ideal para caminar, disfrutar de eventos culturales al aire libre y visitar el Santuario de Guadalupe.</string>
+
+    <string name="mall_galaxy_title">Paseo Altozano</string>
+    <string name="mall_galaxy_subtitle">El centro comercial más moderno</string>
+    <string name="mall_galaxy_detail">Ubicado en la zona sur, cuenta con tiendas departamentales, un amplio patio de comidas y salas de cine de última generación. Ideal para compras de moda y entretenimiento familiar.</string>
+
+    <string name="mall_plaza_norte_title">Espacio Las Américas</string>
+    <string name="mall_plaza_norte_subtitle">Tradicional, con gran variedad de servicios</string>
+    <string name="mall_plaza_norte_detail">Uno de los primeros grandes centros comerciales de la ciudad. Combina tiendas, bancos, un supermercado y acceso a la Torre Financiera.</string>
+
+    <string name="mall_outlets_title">Plaza Morelia</string>
+    <string name="mall_outlets_subtitle">Tiendas ancla y opciones de comida rápida</string>
+    <string name="mall_outlets_detail">Ubicado estratégicamente cerca del centro. Ofrece tiendas ancla, servicios y un cine. Es el lugar de encuentro rápido para muchos morelianos.</string>
+
+    <string name="back_button">Atrás</string>
+</resources>
